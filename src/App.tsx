@@ -41,16 +41,13 @@ function App() {
         eventLogoHeightDesktop="160px"
         backgroundVideo="/riyadh-video.mp4"
         customTheme={webSummitTheme}
-        agentId="c80ea2e4-6847-441b-90e5-45db8fab0e4d"
-        apiKey="7ed3ddee-6e13-4244-92be-2948346b3acf"
+        apiKey={import.meta.env.VITE_HAMSA_API_KEY}
         voiceEnablement={true}
-        voiceAssistantLabel="CLICK TO TALK"
         footerUrl="https://cgc-sa.com/"
         crmButtonUrl="https://shakergroup-admin.onrender.com/"
         crmButtonText="ShakerCRM"
         crmButtonLogo="/shaker-green.png"
         showHamsaLogo={true}
-        logoVariant="light"
         apiEnv="prod"
       />
     </>

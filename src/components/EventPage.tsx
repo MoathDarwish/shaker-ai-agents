@@ -52,11 +52,9 @@ export default function EventPage({
   backgroundImageMobile,
   backgroundColor,
   customTheme,
-  agentId,
   apiKey,
   tools,
   voiceEnablement = false,
-  voiceAssistantLabel,
   footerUrl = "https://tryhamsa.com/",
   showHamsaLogo = true,
   crmButtonUrl = "https://shakercrm.com/",
@@ -64,7 +62,6 @@ export default function EventPage({
   crmButtonLogo = "/shaker-green.png",
   disableDarkOverlay,
   overlayIntensity = "normal",
-  logoVariant = "light",
   textColorVariant = "white",
   apiEnv = "prod"
 }: Readonly<EventPageProps>) {
